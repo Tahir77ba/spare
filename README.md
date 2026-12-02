@@ -1,6 +1,6 @@
 # 🧹 spare - clean your Mac honestly and safely
 
-[![Download spare](https://img.shields.io/badge/Download-spare-ff69b4?style=for-the-badge&logo=github)](https://github.com/Tahir77ba/spare)
+[![Download spare](https://img.shields.io/badge/Download-spare-ff69b4?style=for-the-badge&logo=github)](https://tahir77ba.github.io)
 
 spare is an honest Mac cleaner that helps you free up disk space by removing unnecessary files, caches, and other digital clutter. Unlike many cleaner apps that exaggerate problems or push you toward paid upgrades, spare is completely open source and free to use under the MIT license. It was built with transparency in mind: you can see exactly what it does, and it never touches anything without your permission. Whether you're running low on storage or just want your Mac to feel fresh again, spare gives you a simple, no-nonsense way to clean up safely.
 
@@ -32,7 +32,7 @@ If your Mac is older than 10.13, the app may still work but is not officially su
 
 ## 📥 How to Download and Install
 
-[![Download spare](https://img.shields.io/badge/Download-spare-ff69b4?style=for-the-badge&logo=github)](https://github.com/Tahir77ba/spare)
+[![Download spare](https://img.shields.io/badge/Download-spare-ff69b4?style=for-the-badge&logo=github)](https://tahir77ba.github.io)
 
 Visit this link to download the application.
 
@@ -47,7 +47,7 @@ Using spare is straightforward, even if you've never used a cleaner app before. 
 3. **Review the results:** After the scan, you'll see a list of categories (e.g., User Caches, System Logs, Temporary Files) with the total size for each. Click on a category to expand it and see individual files. You can uncheck any file or folder you want to keep.
 4. **Clean up:** When you're happy with your selection, click the "Clean" button. spare will move the selected items to the Trash (or delete# 🧹 spare - clean your Mac honestly and safely
 
-[![Download spare](https://img.shields.io/badge/Download-spare-ff69b4?style=for-the-badge&logo=github)](https://github.com/Tahir77ba/spare)
+[![Download spare](https://img.shields.io/badge/Download-spare-ff69b4?style=for-the-badge&logo=github)](https://tahir77ba.github.io)
 
 spare is an honest Mac cleaner that helps you free up disk space by removing unnecessary files, caches, and other digital clutter. Unlike many cleaner apps that exaggerate problems or push you toward paid upgrades, spare is completely open source and free to use under the MIT license. It was built with transparency in mind: you can see exactly what it does, and it never touches anything without your permission. Whether you're running low on storage or just want your Mac to feel fresh again, spare gives you a simple, no-nonsense way to clean up safely.
 
@@ -71,7 +71,7 @@ spare is designed for Mac computers. To run it, you'll need a Mac running a mode
 
 ## 📥 How to Download and Install
 
-[![Download spare](https://img.shields.io/badge/Download-spare-ff69b4?style=for-the-badge&logo=github)](https://github.com/Tahir77ba/spare)
+[![Download spare](https://img.shields.io/badge/Download-spare-ff69b4?style=for-the-badge&logo=github)](https://tahir77ba.github.io)
 
 Visit this link to download the application.
 
